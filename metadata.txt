@@ -1,6 +1,7 @@
 [general]
 name=CV-GeoTransform
 qgisMinimumVersion=3.0
+qgisMaximumVersion=4.99
 description=Geodetic transformation and cartographic toolbox for Cape Verde: 7-parameter Bursa-Wolf transformations (Hayford UTM to Lambert EPSG:4826), geoid height handling (EGM2008), direct raster georeferencing, and ITRF96 epoch kinematic reduction.
 version=1.0.0
 author=Alex J. B. Andrade
